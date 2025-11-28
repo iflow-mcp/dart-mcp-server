@@ -1,5 +1,5 @@
 {
-  "name": "dart-mcp-server",
+  "name": "@iflow-mcp/dart-mcp-server",
   "version": "0.2.1",
   "description": "The Dart MCP server",
   "license": "MIT",
@@ -15,7 +15,7 @@
   "bugs": "https://app.dartai.com/p/r/JFyPnhL9En61",
   "type": "module",
   "bin": {
-    "dart-mcp-server": "dist/index.js"
+    "@iflow-mcp/dart-mcp-server": "dist/index.js"
   },
   "files": [
     "dist"
